@@ -23,8 +23,11 @@ id      dur           start        finish       prog  row  pos   col     desc
 112     13            =F112-D112+1 =S113-2      -1    0    a     grey    ""
 113     1             =F111+70     =S113+D113-1 -1    0    a     y       "0.20.2"
 
-114     13            =F114-D114+1 =S115-2      0     0    a     grey    ""
+114     13            =F114-D114+1 =S115-2      -1    0    a     grey    ""
 115     1             =F113+70     =S115+D115-1 0     0    a     y       "0.20.3"
+
+116     13            =F116-D116+1 =S117-2      -1    0    a     grey    ""
+117     1             2026-12-29   =S117+D117-1 -1    0    a     y       "0.20.4"
 
 301     =F301-S301+1  2026-04-01   2026-04-13   -1    1    a     m       "ToggleShowDesktop (#3500)"
 300     =F300-S300+1  =F201+1      2026-05-07   100   1    a     m       "HDR10 (#3424)"
@@ -32,4 +35,3 @@ id      dur           start        finish       prog  row  pos   col     desc
 304     =F304-S304+1  2026-01-01   2026-05-20   100   1    a     m       "toplevel capture (#2968)"
 
 305     =F305-S305+1  2026-04-28   2026-08-10   100   1    a     m       "display labnag config errors (#3697)"
-303     =F303-S303+1  2026-02-01   2026-09-30   -1    1    a     m       "beveled borders (#3382) (#3463)"
